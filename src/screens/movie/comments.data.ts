@@ -1,4 +1,4 @@
-import type {IComment} from "./comment.interface.ts";
+import type {IComment} from "@/shared/types";
 
 export const COMMENTS: IComment[] = [
   {

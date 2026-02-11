@@ -1,4 +1,4 @@
-import type {IMovie} from "./movie.interface.ts";
+import type {IMovie} from "@/shared/types";
 
 export const MOVIES: IMovie[] = [
   {
@@ -14,3 +14,4 @@ export const MOVIES: IMovie[] = [
     trailerYoutubeId: 'LdOM0x0XDMo'
   }
 ]
+

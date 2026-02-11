@@ -1,17 +1,86 @@
-# React + TypeScript + Vite
+# React Netflix Course
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Netflix-inspired web application built with React, TypeScript, Vite, and Redux Toolkit.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ⚡️ **React 19** with TypeScript
+- 🎨 **Tailwind CSS** for styling
+- 🔄 **Redux Toolkit** for state management
+- 🎭 **Theme support** (dark/light mode)
+- 🎬 **Movie browsing** with trailers
+- ❤️ **Favorites system** with Redux
+- 🔍 **Search functionality** 
+- 📱 **Responsive design**
+- 🏗️ **Feature-based architecture**
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **React 19** - UI library
+- **TypeScript** - Type safety
+- **Vite** - Build tool
+- **Redux Toolkit** - State management
+- **React Router** - Routing
+- **Tailwind CSS** - Styling
+
+## 🚀 Getting Started
+
+### Install dependencies
+```bash
+npm install
+```
+
+### Development server
+```bash
+npm run dev
+```
+
+### Build for production
+```bash
+npm run build
+```
+
+### Preview production build
+```bash
+npm run preview
+```
+
+## 📁 Project Structure
+
+```
+src/
+├── components/     # Layout components
+├── features/       # Feature modules (movies, theme)
+├── hooks/          # Custom hooks
+├── providers/      # Context providers
+├── screens/        # Page components
+├── shared/         # Shared resources (types, constants, UI)
+└── store/          # Redux store and slices
+```
+
+## 🎯 State Management
+
+This project uses a **hybrid approach**:
+- **Redux Toolkit** - Global state (movies, favorites, search)
+- **Context API** - UI state (theme)
+- **Local state** - Component-specific state
+
+
+## 🧩 Key Features
+
+### Movies Management
+- Browse movies with ratings
+- Watch trailers in modal
+- Add/remove favorites (Redux powered)
+- Search and filter movies
+
+### Theme System
+- Dark/Light mode toggle
+- Context API implementation
+- Persistent theme preference
+
+## 📝 Development Notes
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 

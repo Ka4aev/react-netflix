@@ -1,4 +1,4 @@
-import {type PropsWithChildren, type FC, useState, useEffect} from "react";
+import { type PropsWithChildren, type FC, useState, useEffect } from "react";
 import { ThemeContext, type ThemeType} from "./theme.context";
 
 export const ThemeProvider: FC<PropsWithChildren> = ({ children }) => {
@@ -22,3 +22,4 @@ export const ThemeProvider: FC<PropsWithChildren> = ({ children }) => {
       </ThemeContext.Provider>
   )
 }
+

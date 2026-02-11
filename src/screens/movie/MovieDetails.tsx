@@ -1,6 +1,6 @@
 import {useParams} from "react-router-dom";
 import {lazy, Suspense, useMemo} from "react";
-import {MOVIES} from "../home/movies.data.ts";
+import {MOVIES} from "@/features/movies/movies.data";
 
 const LazyMovieComments = lazy(()=> import("./MovieComments"))
 
